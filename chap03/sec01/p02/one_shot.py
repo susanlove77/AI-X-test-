@@ -1,6 +1,8 @@
 from openai import OpenAI
-
-api_key = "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"
+from dotenv import load_dotenv
+import os
+load_dotenv()
+api_key = os.getenv("OPENAI_API_KEY") # 환경 변수에서 API 키 가져오기
 
 client = OpenAI(api_key=api_key)
 

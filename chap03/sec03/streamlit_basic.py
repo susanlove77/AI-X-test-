@@ -7,7 +7,7 @@ load_dotenv()
 
 with st.sidebar:
     # openai_api_key = os.getenv('OPENAI_API_KEY') -> 여기에 자기 실제 api_key 넣기 
-    openai_api_key = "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"
+    openai_api_key = os.getenv("OPENAI_API_KEY")
     # openai_api_key = st.text_input("OpenAI API Key", key="chatbot_api_key", type="-password")
     "[Get an OpenAI API key](https://platform.openai.com/account/api-keys)"
     "[View the source code](https://github.com/streamlit/llm-examples/blob/main/Chatbot.py)"
